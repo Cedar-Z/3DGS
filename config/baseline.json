@@ -1,0 +1,191 @@
+{
+  "map": {
+    "ply": "../assets/scan/test2_yup.ply",
+    "source_up": "-y",
+    "scale_m": 1.0,
+    "floor_source": "auto"
+  },
+  "prepared": "../assets/test2_corridor",
+  "camera": {
+    "width": 320,
+    "height": 240,
+    "horizontal_fov_deg": 55.938103999793334,
+    "body_height_m": 0.31,
+    "base_camera_xyzrpy": [
+      0.26,
+      0,
+      0.1,
+      -1.7782946267385622,
+      -0.007578782238704784,
+      -1.5692007939089065
+    ],
+    "K": [
+      [
+        301.3087463378906,
+        0,
+        162.27500915527344
+      ],
+      [
+        0,
+        300.78936767578125,
+        122.49449920654297
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "calibration_source": "recorded Go2 D435i processing CameraInfo 2026-10-28"
+  },
+  "database": {
+    "spacing_m": 0.7,
+    "yaw_views": 12
+  },
+  "robot": {
+    "maximum_speed": 0.35,
+    "minimum_speed": 0.35,
+    "maximum_turn": 1.0,
+    "minimum_turn": 0.5,
+    "goal_radius_m": 0.35
+  },
+  "rates": {
+    "control_hz": 30.0,
+    "sensor_hz": 5.0,
+    "visual_hz": 1.0
+  },
+  "simulation": {
+    "visual_delay_s": 0.15
+  },
+  "decision": {
+    "backend": "static"
+  },
+  "local_policy": {
+    "backend": "temporal",
+    "device": "cuda",
+    "lookahead_m": 0.9,
+    "subgoal_refresh_m": 0.25,
+    "subgoal_radius_m": 0.25,
+    "stopping_radius_m": 0.22
+  },
+  "gsnav": {
+    "safety": {
+      "enabled": true,
+      "body_half_size_m": [
+        0.38,
+        0.2
+      ],
+      "margin_m": 0.06,
+      "horizon_s": 1.0,
+      "command_hold_s": 0.2,
+      "step_s": 0.05,
+      "response_tau_s": [
+        0.15,
+        0.06
+      ],
+      "dynamics": "planar_twist",
+      "control_hz": 30.0
+    },
+    "localization": {
+      "gaussian_atlas": true,
+      "refinement_candidates": 4,
+      "extended_refinement_candidates": 12,
+      "refinement_evaluations": 150,
+      "tracking_evaluations": 48,
+      "tracking_candidates": 20,
+      "maximum_photometric_mae": 0.04,
+      "refine_sparse": false,
+      "refine_tracking": false,
+      "rgbd_alignment": true,
+      "depth_alignment_weight": 0.5,
+      "minimum_position_sigma_m": 0.1,
+      "rotation_first": true,
+      "orientation_subdivisions": 3,
+      "refine_goal": true
+    },
+    "model": {
+      "context": 4,
+      "horizon": 5,
+      "dim": 128,
+      "layers": 2
+    },
+    "expert": {
+      "yaw_candidates": 9,
+      "body_half_size_m": [
+        0.38,
+        0.2
+      ],
+      "collision_margin_m": 0.04,
+      "horizon_s": 1.2,
+      "step_s": 0.2,
+      "arrival_radius_m": 0.12,
+      "costs": {
+        "distance": 5.0,
+        "heading": 0.4,
+        "collision": 1000.0,
+        "clearance": 0.003,
+        "effort": 0.02
+      }
+    },
+    "sampling": {
+      "minimum_route_m": 1.4,
+      "maximum_route_m": 4.0,
+      "episode_limit_s": 30.0,
+      "goal_yaw_jitter_rad": 0.15,
+      "training_seed": 3101,
+      "validation_seed": 9101,
+      "plant": "go2"
+    },
+    "training": {
+      "batch_size": 64,
+      "learning_rate": 0.00012,
+      "validate_every": 150,
+      "loss_weights": {
+        "mode": 1.0,
+        "yaw": 2.0,
+        "path": 10.0,
+        "distance": 0.5,
+        "view_consistency": 0.1,
+        "direction": 0.5
+      }
+    },
+    "sim2real": {
+      "rgb_gain": 0.08,
+      "rgb_noise": 0.004,
+      "depth_noise_m": 0.01,
+      "depth_dropout": 0.02,
+      "velocity_gain_range": [
+        0.9,
+        1.1
+      ],
+      "action_delay_steps": 2,
+      "odometry_noise_xy_m": 0.0004,
+      "odometry_noise_yaw_rad": 0.0002
+    },
+    "inference": {
+      "selection": "argmax",
+      "temperature": 1.0,
+      "seed": 101
+    },
+    "route_action_prior": {
+      "weight": 8.0,
+      "horizon_s": 0.8
+    },
+    "turn_continuity_log_weight": 1.4
+  },
+  "navigation_map": {
+    "obstacle_method": "coherent_centers",
+    "obstacle_minimum_samples": 3,
+    "opacity_min": 0.2,
+    "maximum_gaussian_scale_m": 0.2,
+    "resolution_m": 0.05,
+    "robot_radius_m": 0.29,
+    "margin_m": 0.04,
+    "floor_opacity_min": 0.1,
+    "floor_maximum_gaussian_scale_m": 0.45,
+    "floor_height_tolerance_m": 0.16,
+    "floor_normal_z_min": 0.75,
+    "floor_maximum_vertical_sigma_m": 0.065,
+    "floor_gap_radius_m": 0.3
+  }
+}

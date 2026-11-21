@@ -1,0 +1,397 @@
+{
+  "format": "go2-gsnav-episodes-v2",
+  "split": "validation",
+  "seed": 9101,
+  "beta": 1.0,
+  "source_sha256": "1c8b76b3492729b6528a366f937b26bb55f88c8fe29903cbf19741865a56e172",
+  "camera": {
+    "width": 320,
+    "height": 240,
+    "horizontal_fov_deg": 55.938103999793334,
+    "body_height_m": 0.31,
+    "base_camera_xyzrpy": [
+      0.26,
+      0,
+      0.1,
+      -1.7782946267385622,
+      -0.007578782238704784,
+      -1.5692007939089065
+    ],
+    "K": [
+      [
+        301.3087463378906,
+        0,
+        162.27500915527344
+      ],
+      [
+        0,
+        300.78936767578125,
+        122.49449920654297
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "calibration_source": "recorded Go2 D435i processing CameraInfo 2026-10-28"
+  },
+  "robot": {
+    "maximum_speed": 0.35,
+    "minimum_speed": 0.35,
+    "maximum_turn": 1.0,
+    "minimum_turn": 0.5,
+    "goal_radius_m": 0.35
+  },
+  "map_frame": {
+    "source_up": "-y",
+    "scale_m": 1.0,
+    "floor_source": -0.9394059181213379
+  },
+  "articulated_gait_simulated": true,
+  "model_spec": {
+    "context": 4,
+    "horizon": 5,
+    "dim": 128,
+    "layers": 2
+  },
+  "teacher": "offline_collision_aware_MPC",
+  "action_codebook": [
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      -0.75
+    ],
+    [
+      0.0,
+      -0.5
+    ],
+    [
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.75
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      -0.75
+    ],
+    [
+      1.0,
+      -0.5
+    ],
+    [
+      1.0,
+      -0.25
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.25
+    ],
+    [
+      1.0,
+      0.5
+    ],
+    [
+      1.0,
+      0.75
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "coordinate_labels": "body_relative_route_only_no_absolute_xy",
+  "image_size": [
+    96,
+    72
+  ],
+  "sensor_render_size": [
+    320,
+    240
+  ],
+  "frames": 269,
+  "episodes": [
+    {
+      "file": "episode_00000.npz",
+      "task": {
+        "id": "f47df15b0071f976",
+        "start": [
+          -6.747787035836379,
+          0.7493633332509715,
+          -0.6908083087514179
+        ],
+        "goal": [
+          -3.8412451359775437,
+          0.661166020271495,
+          0.8174772236979377
+        ],
+        "geodesic_m": 3.2650198627360387,
+        "seed": 9101
+      },
+      "frames": 42,
+      "goals": 10,
+      "sha256": "8bb894f9ca7ab0668975aa94811de5e4f16e703cf488e30a351f14a483363126",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9409042065966802,
+        1.0633676552850155
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00001.npz",
+      "task": {
+        "id": "2b14e5a00d5de76e",
+        "start": [
+          -1.8544230813362261,
+          0.3425774906785458,
+          0.29229772212006555
+        ],
+        "goal": [
+          -3.9404414441920905,
+          0.8301263107449885,
+          -0.6995559095747312
+        ],
+        "geodesic_m": 2.337800106321619,
+        "seed": 9101
+      },
+      "frames": 33,
+      "goals": 8,
+      "sha256": "a8e75d498448398f73465dd3a1cc191c5a5c9624a17a8a6437d91e828392f471",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0786456151758483,
+        1.0632700049155501
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00002.npz",
+      "task": {
+        "id": "ecbe520c49a06f33",
+        "start": [
+          -2.3456915865544223,
+          0.5484647927367275,
+          -3.1362090089890793
+        ],
+        "goal": [
+          -4.241387919013321,
+          0.9314602164903645,
+          -2.1898893063281606
+        ],
+        "geodesic_m": 2.290701580693924,
+        "seed": 9101
+      },
+      "frames": 27,
+      "goals": 7,
+      "sha256": "c81d4601698479c5b0338d64ba437bc293724ddcc48eba9de43304d9fc705187",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9987528836892172,
+        0.9757449502739832
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00003.npz",
+      "task": {
+        "id": "aef18dcaaab4c65d",
+        "start": [
+          -8.136737626044138,
+          1.2470214391085097,
+          2.0070519923948895
+        ],
+        "goal": [
+          -6.0375373299432615,
+          1.2626376401420711,
+          1.8351259250030232
+        ],
+        "geodesic_m": 2.2141844761542204,
+        "seed": 9101
+      },
+      "frames": 34,
+      "goals": 7,
+      "sha256": "a958e4c94c15432ea106743ed097bbdf8ee780bb864d79324ddd0f6e9b95ce0a",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9507952066420543,
+        0.917949755784667
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00004.npz",
+      "task": {
+        "id": "459ec43509a8e519",
+        "start": [
+          -3.7335488751491965,
+          0.6343515115107091,
+          2.6935640534167415
+        ],
+        "goal": [
+          -6.250362878328768,
+          1.1319592688604663,
+          2.211268636199053
+        ],
+        "geodesic_m": 2.830698822788637,
+        "seed": 9101
+      },
+      "frames": 37,
+      "goals": 9,
+      "sha256": "62c5d31f50634dca820fda47169a11ce76efe0cd4002645dca0772fdd97af4d3",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9420797496704785,
+        0.9784278161635169
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00005.npz",
+      "task": {
+        "id": "7f81b33ee7707d93",
+        "start": [
+          -5.763748478499376,
+          0.7322078782047506,
+          -2.493199443307221
+        ],
+        "goal": [
+          -8.044596959616795,
+          1.1584035270507798,
+          0.868355307992803
+        ],
+        "geodesic_m": 2.581003850562338,
+        "seed": 9101
+      },
+      "frames": 34,
+      "goals": 8,
+      "sha256": "726c05caca449ce509a89ec22b05751f33e7727a35b786fea17e9455fd3d71ee",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9706601726683008,
+        1.059592957476312
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00006.npz",
+      "task": {
+        "id": "c021fd4ae7e1549b",
+        "start": [
+          -3.869515339395502,
+          0.7630748826580661,
+          -1.5185252456649847
+        ],
+        "goal": [
+          -5.453208186907861,
+          0.4566949942452983,
+          -0.4145189699757559
+        ],
+        "geodesic_m": 1.9551784896087216,
+        "seed": 9101
+      },
+      "frames": 28,
+      "goals": 6,
+      "sha256": "55960acc0f6b5b460a287998da3791fab532a47210eea5854536299249274c62",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9816544619475075,
+        1.0770405741995175
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00007.npz",
+      "task": {
+        "id": "8c61aaf9e17e0b4b",
+        "start": [
+          -5.447366426183699,
+          1.0634669336886142,
+          -0.03831167867620788
+        ],
+        "goal": [
+          -7.2319600784408635,
+          1.4473119650544077,
+          -1.584547600508724
+        ],
+        "geodesic_m": 1.9976465387451376,
+        "seed": 9101
+      },
+      "frames": 34,
+      "goals": 6,
+      "sha256": "b4dc59be48a40e647741071b461e54839197f879c53fa55661c3739a3ac46400",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.006440075091778,
+        0.9015533650447644
+      ],
+      "command_delay_control_steps": 1
+    }
+  ],
+  "checkpoint": null,
+  "Gaussian_multiview_equivalence": true,
+  "confidence_source": "Gaussian_alpha_and_valid_depth",
+  "goal_yaw_offsets_rad": [
+    0.0,
+    0.15
+  ],
+  "depth_safety_guard": true,
+  "collector_source_sha256": "b2bc1606c4e11d7127dabeb7c8912990f7945d8f09b2ada49f7923f685a71a32",
+  "rng": "independent_seed_sequence_per_episode",
+  "sim2real": {
+    "rgb_gain": 0.08,
+    "rgb_noise": 0.004,
+    "depth_noise_m": 0.01,
+    "depth_dropout": 0.02,
+    "velocity_gain_range": [
+      0.9,
+      1.1
+    ],
+    "action_delay_steps": 2,
+    "odometry_noise_xy_m": 0.0004,
+    "odometry_noise_yaw_rad": 0.0002
+  },
+  "wall_s": 47.93927604693454
+}

@@ -1,0 +1,1237 @@
+{
+  "format": "go2-gsnav-episodes-v2",
+  "split": "train",
+  "seed": 3101,
+  "beta": 1.0,
+  "source_sha256": "1c8b76b3492729b6528a366f937b26bb55f88c8fe29903cbf19741865a56e172",
+  "camera": {
+    "width": 320,
+    "height": 240,
+    "horizontal_fov_deg": 55.938103999793334,
+    "body_height_m": 0.31,
+    "base_camera_xyzrpy": [
+      0.26,
+      0,
+      0.1,
+      -1.7782946267385622,
+      -0.007578782238704784,
+      -1.5692007939089065
+    ],
+    "K": [
+      [
+        301.3087463378906,
+        0,
+        162.27500915527344
+      ],
+      [
+        0,
+        300.78936767578125,
+        122.49449920654297
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "calibration_source": "recorded Go2 D435i processing CameraInfo 2026-10-28"
+  },
+  "robot": {
+    "maximum_speed": 0.35,
+    "minimum_speed": 0.35,
+    "maximum_turn": 1.0,
+    "minimum_turn": 0.5,
+    "goal_radius_m": 0.35
+  },
+  "map_frame": {
+    "source_up": "-y",
+    "scale_m": 1.0,
+    "floor_source": -0.9394059181213379
+  },
+  "articulated_gait_simulated": true,
+  "model_spec": {
+    "context": 4,
+    "horizon": 5,
+    "dim": 128,
+    "layers": 2
+  },
+  "teacher": "offline_collision_aware_MPC",
+  "action_codebook": [
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      -0.75
+    ],
+    [
+      0.0,
+      -0.5
+    ],
+    [
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.75
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      -0.75
+    ],
+    [
+      1.0,
+      -0.5
+    ],
+    [
+      1.0,
+      -0.25
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.25
+    ],
+    [
+      1.0,
+      0.5
+    ],
+    [
+      1.0,
+      0.75
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "coordinate_labels": "body_relative_route_only_no_absolute_xy",
+  "image_size": [
+    96,
+    72
+  ],
+  "sensor_render_size": [
+    320,
+    240
+  ],
+  "frames": 1504,
+  "episodes": [
+    {
+      "file": "episode_00000.npz",
+      "task": {
+        "id": "2defc6f4679279b6",
+        "start": [
+          -5.958088079009088,
+          0.7304572888740172,
+          -2.0377348506410744
+        ],
+        "goal": [
+          -3.2575005086345916,
+          0.46790561848205703,
+          2.6223373260193794
+        ],
+        "geodesic_m": 2.947670175819196,
+        "seed": 3101
+      },
+      "frames": 43,
+      "goals": 9,
+      "sha256": "32c704a973dbdcf62d22bc5ff8ffd2e4fddac14dbc5e512c3bec1d42e8aa744b",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9293836381475535,
+        1.0252479044910512
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00001.npz",
+      "task": {
+        "id": "ea63c30844624ae8",
+        "start": [
+          0.2502379105236101,
+          0.23575777287191368,
+          -0.07858128157883293
+        ],
+        "goal": [
+          -1.5365876211644942,
+          0.13762459709704167,
+          0.8014396457951638
+        ],
+        "geodesic_m": 2.098179091167048,
+        "seed": 3101
+      },
+      "frames": 35,
+      "goals": 2,
+      "sha256": "bc8e1a4c14d2f05fcf52b06953192d2b020bce3678217602db24921cab184db3",
+      "expert_reached": false,
+      "contact": true,
+      "student_actions": 0,
+      "failure_reason": "contact_or_fall",
+      "response_gain": [
+        1.0945771310852457,
+        0.9847437833433422
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00002.npz",
+      "task": {
+        "id": "306db6f499619662",
+        "start": [
+          0.4514780625010574,
+          0.16938432824772434,
+          1.9922847613213372
+        ],
+        "goal": [
+          -2.651054721438784,
+          0.16082311257212245,
+          -2.3715554171731705
+        ],
+        "geodesic_m": 3.2960004058253562,
+        "seed": 3101
+      },
+      "frames": 45,
+      "goals": 11,
+      "sha256": "be79bb8bf88d477b7c9cbb6408a5e08338bbbe166e0d0efa786499898f56a54e",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0303559520103398,
+        0.9253011369704989
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00003.npz",
+      "task": {
+        "id": "24ccea4ae5c0aa05",
+        "start": [
+          0.3317704086599012,
+          -0.15255664029296867,
+          0.5502982253576887
+        ],
+        "goal": [
+          -2.2417608106434135,
+          0.4665693739065425,
+          -0.3581532968124024
+        ],
+        "geodesic_m": 2.944019600522042,
+        "seed": 3101
+      },
+      "frames": 43,
+      "goals": 9,
+      "sha256": "c6679a5d09799d86929b190563cb9c91863d01cd61fca9fb5ce08a002451a1f3",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0550229628080452,
+        0.9351015170156578
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00004.npz",
+      "task": {
+        "id": "ad484f47d1b97ed3",
+        "start": [
+          -7.747363848125548,
+          1.6563491835286344,
+          -1.3339718026360248
+        ],
+        "goal": [
+          -6.058268986755343,
+          0.8369130277116625,
+          -1.7136897676218394
+        ],
+        "geodesic_m": 2.0537260157739237,
+        "seed": 3101
+      },
+      "frames": 28,
+      "goals": 6,
+      "sha256": "01fbeb0ecc4b8f97cda16eb4bc6e68fcbdf4896ea07b78526a4c07ce0f5cd3de",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9843053037279103,
+        0.9515312979840616
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00005.npz",
+      "task": {
+        "id": "1cd5617e1cdd713f",
+        "start": [
+          -2.8470855061470726,
+          0.031131449656310917,
+          1.1960987629273365
+        ],
+        "goal": [
+          -4.766452217341716,
+          0.6458914530328089,
+          1.4116691425617045
+        ],
+        "geodesic_m": 2.325999272826882,
+        "seed": 3101
+      },
+      "frames": 27,
+      "goals": 7,
+      "sha256": "59527c354f5c8dd6dbf9bbdef6c122b3844e3442a69d42dac131c23ea9cef986",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9908765353931581,
+        1.0625568054233139
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00006.npz",
+      "task": {
+        "id": "5a2f7f007f477bcc",
+        "start": [
+          -5.234462015743139,
+          0.9513758437476526,
+          0.5782715142279335
+        ],
+        "goal": [
+          -1.7318943303434058,
+          0.030413473020625144,
+          -2.711221788510242
+        ],
+        "geodesic_m": 3.9150639546632275,
+        "seed": 3101
+      },
+      "frames": 48,
+      "goals": 12,
+      "sha256": "a5321a175c3d070464a4fad9d9aecc228f4f9fa5de5656267b11689761d5ccda",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.07790083754075,
+        0.9261174875044321
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00007.npz",
+      "task": {
+        "id": "d3210e5b813f0d62",
+        "start": [
+          -5.731930788020088,
+          0.6640590531936047,
+          -0.3536909335048821
+        ],
+        "goal": [
+          -8.031806084421186,
+          1.157483938741634,
+          -1.9032509190002622
+        ],
+        "geodesic_m": 2.691095558839825,
+        "seed": 3101
+      },
+      "frames": 41,
+      "goals": 9,
+      "sha256": "6c95e4623b379dc977ff701e18b8488e601a66ab4206171a82e593e12b0ff29f",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0168629903498312,
+        1.0566566788194607
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00008.npz",
+      "task": {
+        "id": "f5e6005a6babcc66",
+        "start": [
+          -4.056251479115888,
+          0.5625234778667658,
+          2.5933966941469677
+        ],
+        "goal": [
+          -7.243303602460542,
+          1.5451149479085804,
+          1.832880781356094
+        ],
+        "geodesic_m": 3.636499527482497,
+        "seed": 3101
+      },
+      "frames": 50,
+      "goals": 12,
+      "sha256": "88ad7bcff9c08d4258e2d4522ad145c531c61ab59bd6139074d8d0786e8d4f3d",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9447159052385498,
+        1.0992862842492976
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00009.npz",
+      "task": {
+        "id": "3bc7bf5be1e7a129",
+        "start": [
+          -4.240242570978141,
+          0.36362816378819407,
+          0.8322689279452034
+        ],
+        "goal": [
+          -2.045646497846881,
+          -0.059815311714051515,
+          0.9116966548815624
+        ],
+        "geodesic_m": 2.534605348040866,
+        "seed": 3101
+      },
+      "frames": 39,
+      "goals": 8,
+      "sha256": "ddeabe2175e1c6e373c15b01896daf17c786874b66fda9708fdf92df47baad14",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9136230357438069,
+        0.9457945528054132
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00010.npz",
+      "task": {
+        "id": "1566545f5874da89",
+        "start": [
+          -2.34959176521902,
+          0.3345911650814098,
+          -0.16977945468803357
+        ],
+        "goal": [
+          -4.240969143826674,
+          0.549730828584494,
+          0.021514135081837527
+        ],
+        "geodesic_m": 2.007291820949828,
+        "seed": 3101
+      },
+      "frames": 35,
+      "goals": 6,
+      "sha256": "e861f327875ad9247e727a4b93e28307470fb1334ea8d240e10c4099c01544a6",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.979562779870342,
+        0.998529538591626
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00011.npz",
+      "task": {
+        "id": "06559e4ebb0c64ae",
+        "start": [
+          -0.35432426061520284,
+          0.06122487937296298,
+          2.7723636781124164
+        ],
+        "goal": [
+          -2.6408494691578577,
+          -0.03531951654462387,
+          2.7939498661314017
+        ],
+        "geodesic_m": 2.5950132471332297,
+        "seed": 3101
+      },
+      "frames": 33,
+      "goals": 8,
+      "sha256": "e8056de23cd8b9c2590da409ab188313b68a6db4f94bdc15636bb0f802dc6f1c",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9557223837287248,
+        0.915152506665422
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00012.npz",
+      "task": {
+        "id": "02017dc871fd49b6",
+        "start": [
+          -1.2543627473276375,
+          0.04484457925921975,
+          0.6442747242227052
+        ],
+        "goal": [
+          -3.969493059760926,
+          0.4694768158440318,
+          -0.6729415185883361
+        ],
+        "geodesic_m": 2.9585735946941414,
+        "seed": 3101
+      },
+      "frames": 42,
+      "goals": 10,
+      "sha256": "5b4ad9eef0866bbbbf006099159a0e01c7ec0974f79b412f4490ad97895e4288",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0472260071401336,
+        0.9751310810574912
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00013.npz",
+      "task": {
+        "id": "7a185a64b20e0538",
+        "start": [
+          -3.250337527391365,
+          0.4651788250469439,
+          -0.9020177726632803
+        ],
+        "goal": [
+          -1.832117461776059,
+          0.05915102578720516,
+          1.6047824557274302
+        ],
+        "geodesic_m": 1.6009559699839642,
+        "seed": 3101
+      },
+      "frames": 18,
+      "goals": 5,
+      "sha256": "6d27431edf5e3ff85403fa82a888830cc2f7b7cbf8ab23f30bf00b51f84796cb",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0337040399819493,
+        1.037437352043431
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00014.npz",
+      "task": {
+        "id": "ad9c910d53f0044b",
+        "start": [
+          -3.636735174044749,
+          0.7329515225983516,
+          -2.4253052450711152
+        ],
+        "goal": [
+          -2.3430364403775603,
+          -0.044328183478782535,
+          0.8165299056833235
+        ],
+        "geodesic_m": 1.7205316911170008,
+        "seed": 3101
+      },
+      "frames": 22,
+      "goals": 5,
+      "sha256": "4c01595993ade2dd0fad8710ca4279e1c0c863ff56e9f9bfcc424d9c968c51fb",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9364222384659695,
+        1.0240020819479128
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00015.npz",
+      "task": {
+        "id": "1497d1b1e1c76cb2",
+        "start": [
+          -2.139801351900994,
+          0.661890542379567,
+          -0.09784641376963688
+        ],
+        "goal": [
+          -4.834134372984849,
+          0.9330700494930938,
+          -0.15102089543099417
+        ],
+        "geodesic_m": 3.028816843563088,
+        "seed": 3101
+      },
+      "frames": 45,
+      "goals": 10,
+      "sha256": "13aec788d4f9cc3c7c27cbbe48fa96f5b62e8f71a37ca4ffb5f27413d72bf0c9",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.015145336630231,
+        1.0297022385775627
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00016.npz",
+      "task": {
+        "id": "3b01194b2944471f",
+        "start": [
+          -2.6526149536336163,
+          0.23907521722935332,
+          -3.0206640576790527
+        ],
+        "goal": [
+          -4.263245698888014,
+          0.6315118520210812,
+          2.251920024218082
+        ],
+        "geodesic_m": 1.7996621605793035,
+        "seed": 3101
+      },
+      "frames": 23,
+      "goals": 5,
+      "sha256": "a39698fc62c9085c5346c3d32016b0dfee886c8f5960b1e5537ee7fab4454ea0",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9840564788764954,
+        0.9407795556192964
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00017.npz",
+      "task": {
+        "id": "78a6f824423cbc74",
+        "start": [
+          -3.2651150627164225,
+          0.449932459673236,
+          -2.8872426432264127
+        ],
+        "goal": [
+          -6.939658134065346,
+          1.0638554631106893,
+          -1.9998237747741636
+        ],
+        "geodesic_m": 3.9809328868628926,
+        "seed": 3101
+      },
+      "frames": 51,
+      "goals": 13,
+      "sha256": "314c577520872808cc45d988a6e46fa891a644307b5c939306f20067ac09e4c1",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0194894953834497,
+        0.9357084086383323
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00018.npz",
+      "task": {
+        "id": "2b19b56b9df06172",
+        "start": [
+          -4.844431497356057,
+          0.834915537711679,
+          -1.942443022093262
+        ],
+        "goal": [
+          -1.937053754161362,
+          0.361471316477738,
+          0.9549163943209509
+        ],
+        "geodesic_m": 3.140483541201119,
+        "seed": 3101
+      },
+      "frames": 41,
+      "goals": 10,
+      "sha256": "1ccb09ca501e69b144037404caa035f88f849cbd72ab498f736e2320dfb06e97",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.006943516762044,
+        1.0675847563876524
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00019.npz",
+      "task": {
+        "id": "4a3eba275320663b",
+        "start": [
+          -3.962694629653525,
+          0.3426378113342814,
+          -1.386100920727183
+        ],
+        "goal": [
+          -6.3391539516079485,
+          1.2328799971612516,
+          -2.6419635587858417
+        ],
+        "geodesic_m": 2.8077337059061533,
+        "seed": 3101
+      },
+      "frames": 37,
+      "goals": 8,
+      "sha256": "62c921f2a8ef9a8bc783a479168dfea39dfbb3363a596a8820af5542f482ad61",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0957982254755885,
+        1.0268313847838708
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00020.npz",
+      "task": {
+        "id": "8a1b2e33f0097c84",
+        "start": [
+          -1.1561898132724138,
+          0.2588869306887387,
+          -2.4932595147121273
+        ],
+        "goal": [
+          -3.4469542678749265,
+          0.2576929061854472,
+          2.644065533032612
+        ],
+        "geodesic_m": 2.4019467165067585,
+        "seed": 3101
+      },
+      "frames": 30,
+      "goals": 7,
+      "sha256": "3d07731fe077cd4b1ec3c6898a375a8df57a8670d86d20eb2730ed9416dcb5be",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0390392088323779,
+        1.0692160693829367
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00021.npz",
+      "task": {
+        "id": "ba9d7fe9cc7c94ae",
+        "start": [
+          -3.143381123140814,
+          0.532210485374911,
+          3.042577731450997
+        ],
+        "goal": [
+          -0.8413712772169613,
+          -0.03015556798351293,
+          1.9551792414321714
+        ],
+        "geodesic_m": 2.647726959991872,
+        "seed": 3101
+      },
+      "frames": 39,
+      "goals": 8,
+      "sha256": "b64f15cd20b6e6ebf528394a81162d8b483c0568ccf0354f5fb7c241fee89836",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9794640871556618,
+        1.0155210101599215
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00022.npz",
+      "task": {
+        "id": "3f7536ab10782101",
+        "start": [
+          -2.1525099746740928,
+          0.7366296307095547,
+          -2.631882895303851
+        ],
+        "goal": [
+          -3.9539079039252027,
+          0.46077325802483626,
+          -0.9613882665130871
+        ],
+        "geodesic_m": 2.0079067761442033,
+        "seed": 3101
+      },
+      "frames": 27,
+      "goals": 6,
+      "sha256": "8641069d567243b87f4b5255aa2e272e4d145ad097cb1ccaa7bc02f1ccf3d452",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.933138491652472,
+        1.0556660654357242
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00023.npz",
+      "task": {
+        "id": "f9b6d8321429e0fd",
+        "start": [
+          -6.246734009240621,
+          1.4542897188618011,
+          2.5521749080968297
+        ],
+        "goal": [
+          -2.9605692684043023,
+          0.3556292241079005,
+          -1.2970418923020066
+        ],
+        "geodesic_m": 3.8315799463337745,
+        "seed": 3101
+      },
+      "frames": 59,
+      "goals": 12,
+      "sha256": "a97b1be7be61b2423089e3bc224b23269c6b0faeb527ca149cb4a2424142f2de",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9329678690586977,
+        1.0101236893561203
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00024.npz",
+      "task": {
+        "id": "ec1867178e753648",
+        "start": [
+          -0.26902935373848996,
+          0.05016546998065861,
+          1.4149221516999368
+        ],
+        "goal": [
+          -2.1370826849968125,
+          0.34953393246654724,
+          2.1851382526756735
+        ],
+        "geodesic_m": 2.056219862181745,
+        "seed": 3101
+      },
+      "frames": 150,
+      "goals": 4,
+      "sha256": "3c85ddb13c64af2e940469f92f03e557f02c8ee8b6bab728f17f7b5b44e33f91",
+      "expert_reached": false,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": "time_limit",
+      "response_gain": [
+        0.9537814997981502,
+        0.940622343826758
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00025.npz",
+      "task": {
+        "id": "c4d3238149090a8b",
+        "start": [
+          -3.3501715935110417,
+          0.1562186881545208,
+          2.468372552298427
+        ],
+        "goal": [
+          -1.5369702663648817,
+          0.2354239747102202,
+          -2.374456857891542
+        ],
+        "geodesic_m": 1.950035941500383,
+        "seed": 3101
+      },
+      "frames": 29,
+      "goals": 7,
+      "sha256": "8302fb25a9ed53b453bbd077135dac79379a3e0ec24f8bf55bfefe29ad386946",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0635233700011697,
+        1.0127743791322892
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00026.npz",
+      "task": {
+        "id": "0e3d11d79006ffe0",
+        "start": [
+          -6.167950988587311,
+          1.0351031285808636,
+          1.0807085723626892
+        ],
+        "goal": [
+          -7.734810743795903,
+          1.4571176069925198,
+          -2.0198747066512457
+        ],
+        "geodesic_m": 1.8057867515546617,
+        "seed": 3101
+      },
+      "frames": 20,
+      "goals": 5,
+      "sha256": "e53d14f869e896310593bff057cc40a86d34960eedd71b147c3d0a451e3d6fd9",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0533846213394802,
+        1.097985514435035
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00027.npz",
+      "task": {
+        "id": "d060d5f6ea128454",
+        "start": [
+          -4.051830959954788,
+          0.7642553438914025,
+          1.9155259334950143
+        ],
+        "goal": [
+          -1.8587571254141553,
+          -0.043753171939240366,
+          0.04210049545404004
+        ],
+        "geodesic_m": 2.6150788042658832,
+        "seed": 3101
+      },
+      "frames": 42,
+      "goals": 8,
+      "sha256": "5da1196d234acb76028dafb3606ae130fb5b62e7eb63c648dc92a6017139592d",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9239658038888247,
+        1.0404511091484958
+      ],
+      "command_delay_control_steps": 2
+    },
+    {
+      "file": "episode_00028.npz",
+      "task": {
+        "id": "da422ca7601f58bf",
+        "start": [
+          -7.936325731703128,
+          1.7655437410610395,
+          0.4800812877335363
+        ],
+        "goal": [
+          -5.936178084701382,
+          1.1577997541068012,
+          0.4142692643969452
+        ],
+        "geodesic_m": 2.2851014125017106,
+        "seed": 3101
+      },
+      "frames": 33,
+      "goals": 7,
+      "sha256": "522847c637f6e16cc94e2ed47cb706120921c9e5309b614fca0a43812483b553",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.014581817221067,
+        1.0522902014408813
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00029.npz",
+      "task": {
+        "id": "f3aa0fe48303c7b6",
+        "start": [
+          -7.349289662311991,
+          1.1637792305923282,
+          -1.286519170883287
+        ],
+        "goal": [
+          -3.9427446591000956,
+          0.36389164905985355,
+          3.0719135181113115
+        ],
+        "geodesic_m": 3.760840578800986,
+        "seed": 3101
+      },
+      "frames": 55,
+      "goals": 12,
+      "sha256": "bd8a5373da6bddfc9bc6c57d66e95024d795ea3ea07f766a119e9f0dc37d9c61",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9160732129141239,
+        1.0248369188297746
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00030.npz",
+      "task": {
+        "id": "0d5bb352c2dd9e27",
+        "start": [
+          -3.4459079104546206,
+          0.24732619564338965,
+          3.013410152968331
+        ],
+        "goal": [
+          -6.264747166400627,
+          1.0678453833366843,
+          -0.562573211423258
+        ],
+        "geodesic_m": 3.1594093475032383,
+        "seed": 3101
+      },
+      "frames": 40,
+      "goals": 10,
+      "sha256": "247c6011c109c1e19834930fc90575f97c64b07c4f0a5de763e112cf561f2e7f",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.006445986565683,
+        0.9151570007060199
+      ],
+      "command_delay_control_steps": 1
+    },
+    {
+      "file": "episode_00031.npz",
+      "task": {
+        "id": "07938f9f4b4f3181",
+        "start": [
+          -3.9358787110918074,
+          0.26723131108901993,
+          -0.8856081931067226
+        ],
+        "goal": [
+          -7.1486835957693495,
+          1.2608904051790923,
+          0.7022163843350846
+        ],
+        "geodesic_m": 3.6474616806652778,
+        "seed": 3101
+      },
+      "frames": 57,
+      "goals": 11,
+      "sha256": "29ef0044d82318fe7fe540548a93f74731c78a28d53220a5df712b473c8b7bf0",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0026523600340784,
+        1.0080718502220887
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00032.npz",
+      "task": {
+        "id": "6973e5254ab66a49",
+        "start": [
+          -3.963724278886081,
+          0.5622352693845455,
+          2.1835845374923855
+        ],
+        "goal": [
+          -2.3427146513078916,
+          0.5398441406702126,
+          1.2844767064523648
+        ],
+        "geodesic_m": 1.7137277678388543,
+        "seed": 3101
+      },
+      "frames": 27,
+      "goals": 5,
+      "sha256": "5a748135a480457aba33f8a558bf3578fae0fdb423dd949224b72099d33cf24c",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        1.0719304252056885,
+        0.9823452415445326
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00033.npz",
+      "task": {
+        "id": "c3753e758b5868dd",
+        "start": [
+          -5.150918568247346,
+          0.7369330796135249,
+          2.279568848636792
+        ],
+        "goal": [
+          -7.640809319608011,
+          1.666071888385436,
+          1.1169927990936133
+        ],
+        "geodesic_m": 2.9044055353427334,
+        "seed": 3101
+      },
+      "frames": 38,
+      "goals": 9,
+      "sha256": "5cad5fa122ca9f6bf13ecc72faffba5cb73e4f39414348548b3ba9b01cf6d534",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9837135912037634,
+        0.9052315403296258
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00034.npz",
+      "task": {
+        "id": "72782d3b378bbf74",
+        "start": [
+          -4.951840590672121,
+          0.9368287283841491,
+          0.6804819839598144
+        ],
+        "goal": [
+          -1.74882361989208,
+          0.06706168862172306,
+          1.6866802358118278
+        ],
+        "geodesic_m": 3.6031936560637154,
+        "seed": 3101
+      },
+      "frames": 52,
+      "goals": 11,
+      "sha256": "699fe6e6d4fb471e2b9c076438c7bf3b38225e09d6cd5f7ad4a6852ec977319c",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9142113547055535,
+        1.0651768737472058
+      ],
+      "command_delay_control_steps": 0
+    },
+    {
+      "file": "episode_00035.npz",
+      "task": {
+        "id": "6e8c468bc47f09a4",
+        "start": [
+          -1.0506558938507051,
+          0.3360585868432766,
+          0.736857906059289
+        ],
+        "goal": [
+          -4.569260353064357,
+          0.6685019757327053,
+          -3.1361023860446777
+        ],
+        "geodesic_m": 3.747770997540578,
+        "seed": 3101
+      },
+      "frames": 60,
+      "goals": 12,
+      "sha256": "49cf62c84a282b5b881ca76030a707d182ab76fb11c15d22db15acad59e1de6c",
+      "expert_reached": true,
+      "contact": false,
+      "student_actions": 0,
+      "failure_reason": null,
+      "response_gain": [
+        0.9090959478532322,
+        1.0914234378237793
+      ],
+      "command_delay_control_steps": 1
+    }
+  ],
+  "checkpoint": null,
+  "Gaussian_multiview_equivalence": true,
+  "confidence_source": "Gaussian_alpha_and_valid_depth",
+  "goal_yaw_offsets_rad": [
+    0.0,
+    0.15
+  ],
+  "depth_safety_guard": true,
+  "collector_source_sha256": "b2bc1606c4e11d7127dabeb7c8912990f7945d8f09b2ada49f7923f685a71a32",
+  "rng": "independent_seed_sequence_per_episode",
+  "sim2real": {
+    "rgb_gain": 0.08,
+    "rgb_noise": 0.004,
+    "depth_noise_m": 0.01,
+    "depth_dropout": 0.02,
+    "velocity_gain_range": [
+      0.9,
+      1.1
+    ],
+    "action_delay_steps": 2,
+    "odometry_noise_xy_m": 0.0004,
+    "odometry_noise_yaw_rad": 0.0002
+  },
+  "wall_s": 257.8369395179907
+}

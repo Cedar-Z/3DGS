@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "robot": "Unitree Go2 (12 actuated leg joints, free base, no wheels)",
+  "model_source": {
+    "repository": "https://github.com/unitreerobotics/unitree_mujoco",
+    "commit": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+    "path": "unitree_robots/go2",
+    "license": "BSD-3-Clause",
+    "unchanged_source_files": [
+      "go2.xml",
+      "assets/*"
+    ]
+  },
+  "urdf_reference_source": {
+    "repository": "https://github.com/unitreerobotics/unitree_rl_gym",
+    "commit": "276801e46c5d433564f24658bac64f254b7d2d4b",
+    "path": "resources/robots/go2/urdf/go2.urdf",
+    "license": "BSD-3-Clause",
+    "purpose": "Official kinematic reference; actual simulator compiles official MJCF."
+  },
+  "controller_source": {
+    "repository": "https://github.com/fan-ziqi/rl_sar",
+    "commit": "376d42c9b128f963ab08579762d5a216a976ce39",
+    "path": "policy/go2/robot_lab",
+    "license": "Apache-2.0",
+    "policy_sha256": "9f14cb95e74ac9e5e30954da0fc0c33eaa41e337852ebed19fcee869279ade0b",
+    "input": "45: angular_velocity*.25, gravity_vector, commands, joint_position_offset, joint_velocity*.05, previous_actions",
+    "joint_order": "FR hip/thigh/calf, FL hip/thigh/calf, RR hip/thigh/calf, RL hip/thigh/calf",
+    "inference_period_s": 0.02,
+    "physics_timestep_s": 0.005,
+    "simulation_adapter": "Joint torque PD with upstream action scales/gains; bounded gyro-only PI yaw-rate compensation; motor-controlled standing on zero command. No base teleport or external root forces. Not the proprietary Sport policy."
+  },
+  "camera_reference": "config/hardware/go2_d435i_reference.json; actual logged 640x480 aligned-depth CameraInfo; simulator mount is an explicit assumption and MUST be calibrated for physical Go2.",
+  "simulation_modifications": [
+    "Runtime XML absolute meshdir, timestep/integrator, named root freejoint, scene insertion, optical camera intrinsics and assumed extrinsics, render groups, camera housing visual. Original upstream files unchanged.",
+    "Robot visuals and ceiling are included in depth rendering, preventing removal of robot self-occlusion.",
+    "Noise, holes, frame loss and latency are simulator stress parameters, not claimed calibrated D435i errors."
+  ],
+  "files_sha256": {
+    "LICENSE.unitree_mujoco": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25",
+    "assets/base_0.obj": "8cdc53719002a5ee737d867904e534a6d6fa930b616bdcc1b3131e577d4e46c0",
+    "assets/base_1.obj": "39d2f4724ff64dd5a0640c308fd98902a2946660a8d033ec8dbf368fd5af0dd6",
+    "assets/base_2.obj": "29cae463f95d678e4ede863c36c9b19b0d356b8340412add10670d70bdcc3095",
+    "assets/base_3.obj": "f51ba43bf300e68957a0c1aa83eaf3e4926f4ac7e64a0d6c33ae5d21fcbcf5f6",
+    "assets/base_4.obj": "49ddec0129546e5dd2075d5beacf7f207baa2860aeff7626818e64d2efbf3821",
+    "assets/calf_0.obj": "4a818cd563c5b7e2a271504442d05fd777d38cbaa028d4a10ad29c9f87bb355e",
+    "assets/calf_1.obj": "51950c3a153ae3208592df86ea11c9d6756f8f645ebca5caf6910c61aeb03817",
+    "assets/calf_mirror_0.obj": "6dc0406207a1c08a5953fd5962aca1a270fd06593d30d100205e05c1b32d4af2",
+    "assets/calf_mirror_1.obj": "f84f5af90b914633165beb3a5493ee499169144c5797dcf04c6eb5842f74b31a",
+    "assets/foot.obj": "df9e78a7c0110d02557439010f2a5f11f0ec4fd907b32704145dbd6aa7affc0b",
+    "assets/hip_0.obj": "cc29932ab4d251ce3f72389ec4c1f757e44eee138b87e772b648c2bc76b506cd",
+    "assets/hip_1.obj": "3fd5bd9b2ef6abe622c0739d3c67eaa1679b19b47132951972c4892a779ea7cf",
+    "assets/thigh_0.obj": "bb3edfe6a7b04f4f4dff1ce7b05d426ddce941e276cc6372fb542055893c71ec",
+    "assets/thigh_1.obj": "3a631822f9f7d2114b1b79dcdff5abf95103630abb7d91d1f3b8b18117132ed2",
+    "assets/thigh_mirror_0.obj": "07abaedce761f1dd48647384ac14ba1959276bc78d5a2a62051e8f1c6093933b",
+    "assets/thigh_mirror_1.obj": "db984a3e983eabbc9b38183427cca9ab0bb3bdb049f9eab030e06edda36579d6",
+    "controller/LICENSE.rl_sar": "6c18491053290fe1bada9775674b2b14493c4f0fdeab41e013dd5d4c82461d57",
+    "controller/policy.pt": "9f14cb95e74ac9e5e30954da0fc0c33eaa41e337852ebed19fcee869279ade0b",
+    "controller/upstream_base.yaml": "78e9b9c2be72544ab334362535ab876630808f87170ec3e38c56f9817cd53d02",
+    "controller/upstream_config.yaml": "b8fbd540597b9f326fd4acb83d97d72306fb9bbc8ef84e1d8e350871b4de4e37",
+    "go2.xml": "2014a3d76e30f17ab9447d8a67bd015291f74fa4d71ae30d005f1a32bd693d4b",
+    "reference/LICENSE.unitree_rl_gym": "aef6394ba1597725a68308167324e675f562e6606027404deb1b9da254c2b9c1",
+    "reference/go2.urdf": "4f306754e9b3d73930ac8362aa456eb8912f2e886665618e7eced9627c1704a4",
+    "README.md": "07dd1bcf3a71dc795b5bf5e0510ef98e353fea97cd4ec7d9c59fbff417b90e82"
+  }
+}

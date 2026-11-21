@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "go2-gs-image-nav"
+version = "0.2.1"
+description = "Gaussian scene data and temporal image-goal navigation for Go2"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "Pillow>=9", "torch>=2.7", "mujoco>=3.2", "opencv-python-headless==4.11.0.86", "gsplat==1.4.0"]
+
+[project.scripts]
+gsnav = "go2_gs_image_nav.gsnav.cli:main"
+
+[tool.setuptools]
+packages = ["go2_gs_image_nav", "go2_gs_image_nav.gsnav"]
+package-dir = {"go2_gs_image_nav" = "."}
+
+[tool.setuptools.package-data]
+go2_gs_image_nav = ["config/*.json", "scripts/*.sh", "scripts/*.py"]

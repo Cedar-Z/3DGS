@@ -1,0 +1,2 @@
+assets/scan/test2_yup.ply filter=lfs diff=lfs merge=lfs -text
+assets/test2_corridor/gaussian_atlas.npz filter=lfs diff=lfs merge=lfs -text
